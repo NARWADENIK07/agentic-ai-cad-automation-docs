@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+langgraph
+langchain
+langchain-ollama
+pytest
+httpx

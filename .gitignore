@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Local configuration
+*.local
+freecad_path.txt
+
+# Runtime CAD data - do not commit user/customer models
+data/uploads/*
+data/processed/*
+data/reports/*
+!data/uploads/.gitkeep
+!data/processed/.gitkeep
+!data/reports/.gitkeep
+
+# CAD temporary and backup files
+*.FCBak
+*.FCStd1
+*.step~
+*.stp~
+*.stl~
+*.brep~
+
+# Frontend
+node_modules/
+dist/
+build/
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
